@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- week 2 day 1 -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Day 2: Typography & Colors - Style text, add Google Fonts, create color scheme -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <!-- <h1>Welcome to My Portfolio Website</h1> -->
+
+    <header>
+       <h1>Neha Kumari</h1>
+      <nav id="navbar">
+        <a href="#home">Home</a> | 
+        <a href="#about">About</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="themeBtn">Dark Mode</button>
+    </header>
+
+    <main>
+
+         <section id="home">
+        
+        <p>Welcome to my personal portfolio website.</p>
+        <p>I am Neha Kumari, an MCA student interested in Web Development.</p>
+        
+        
+        <button id="welcomeBtn">Click Me</button>
+        <p id="welcomeMessage"></p>
+    </section>
+      <section id="about">
+        <h2>About Me</h2>
+        <img  id="profileImage"
+         src="./Images/profile.png" alt="pic" width="200" />
+
+         <div>
+
+    <button id="previousBtn"><</button>
+
+    <button id="nextBtn">></button>
+
+</div>
+        <p>
+          Hello! My name is Neha Kumari. I am an MCA student interested in Web
+          Development.
+        </p>
+
+        <p>
+          I enjoy learning new technologies and building websites that are
+          simple, responsive, and user-friendly.
+        </p>
+
+        <p>
+          I have knowledge of HTML, CSS, JavaScript, PHP, and MySQL, and I am
+          continuously improving my skills through hands-on projects.
+        </p>
+
+        <p>
+          I have worked on academic projects such as an Employee Management
+          System and have experience creating web applications.
+        </p>
+
+        <p>
+          I am passionate about problem-solving, learning new concepts, and
+          exploring different areas of software development.
+        </p>
+
+        <p>
+          My goal is to start my career as a web developer and contribute to
+          real-world projects while growing my technical skills.
+        </p>
+
+        <button id="toggleBtn">
+        Hide About
+    </button>
+
+        <p>
+          <a href="https://github.com/Nehakum0706" target="_blank">GitHub</a>
+        </p>
+
+        <p>
+          <a
+            href="https://www.linkedin.com/in/neha-kumari-2a1a5a375/"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+
+        <ul class="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>jQuery</li>
+          <li>React</li>
+          <li>Postman</li>
+          <li>Git</li>
+          <li>Github</li>
+          <li>PHP</li>
+          <li>MySQL</li>
+          <li>Nodejs</li>
+
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+
+        <form id="contactForm">
+          <label for="name">Name:</label><br />
+          <input type="text" id="name" name="name">
+          <small id="nameError" class="error"></small><br /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email">
+          <small id="emailError" class="error"></small>
+          <br /><br />
+
+          <label for="message">Message:</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="30"
+          ></textarea>
+          <small id="messageError" class="error"></small>
+          <br /><br />
+
+          <!-- <input class="button" type="submit" value="Send" /> -->
+          <button type="submit"> Send</button>
+          <p id="successMessage"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer><p>@2026 Neha Kumari. All rights reserved. </p></footer>
+    <script src="index.js"></script>
+  </body>
+  
+</html>
